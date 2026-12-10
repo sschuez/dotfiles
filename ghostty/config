@@ -27,3 +27,10 @@ command = /opt/homebrew/bin/bash
 
 # Quit Ghostty when last window closes
 quit-after-last-window-closed = true
+
+# Option-arrows and Option-[ / ] as Alt keys for tmux window cycling.
+# Ghostty's defaults send ESC b / ESC f for Option-arrows; macOS types “ ‘ for brackets.
+keybind = alt+arrow_left=csi:1;3D
+keybind = alt+arrow_right=csi:1;3C
+keybind = alt+bracket_left=csi:91;3u
+keybind = alt+bracket_right=csi:93;3u

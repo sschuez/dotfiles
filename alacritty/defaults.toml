@@ -19,6 +19,18 @@ key = "Return"
 mods = "Shift"
 chars = "\u001b\r"
 
+# Option-[ / Option-] as Alt for tmux window cycling. Without option_as_alt,
+# macOS types “ and ‘. CSI u, because tmux misreads a bare ESC [ / ESC ].
+[[keyboard.bindings]]
+key = "["
+mods = "Alt"
+chars = "\u001b[91;3u"
+
+[[keyboard.bindings]]
+key = "]"
+mods = "Alt"
+chars = "\u001b[93;3u"
+
 # [keyboard]
 # bindings = [
 #   { key = "F11", action = "ToggleFullscreen" },

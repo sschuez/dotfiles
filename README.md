@@ -179,6 +179,21 @@ If migrating from rbenv to mise for Ruby version management:
 
 The dotfiles already handle mise as the primary version manager with automatic fallback to individual tools.
 
+## Claude Code mods
+
+`claude-mods/` is a Claude Code plugin marketplace (`omarchy-dotfiles`), a copy
+of the one in omarchy-dotfiles, so both machines have the same mods.
+
+| Mod | What |
+|---|---|
+| `context-bar` | `/context-bar` (or `/cb`) shows or hides the context window as a stacked bar above the prompt, a colour per category as `/context` draws them, with a legend and the model and its effort. On or off stays across sessions |
+
+The install script runs
+`claude plugin install context-bar --marketplace ~/code/dotfiles/claude-mods`.
+Claude Code reads the mod from this folder, so after an edit run
+`/reload-plugins`. Check it with `claude plugin validate claude-mods/context-bar`
+and `claude plugin test claude-mods/context-bar`.
+
 ## Worktrees (`wt`)
 
 `scripts/wt` creates git worktrees that get their own ports, Docker project and

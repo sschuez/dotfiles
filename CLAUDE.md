@@ -119,6 +119,12 @@ Claude Code's `WorktreeCreate` / `WorktreeRemove` hooks
 omarchy-dotfiles/bin/.local/bin/wt: change it there and copy it here. See the
 README's Worktrees section.
 
+### Claude Code mods
+`claude-mods/` is a plugin marketplace (`context-bar`: `/context-bar` or `/cb`),
+installed by `install_sschuez.sh` and read in place by Claude Code. It is a copy
+of omarchy-dotfiles/claude-mods: change it there and copy it here. See the
+README's Claude Code mods section.
+
 ### Theme Development
 When adding new themes:
 1. Create a new folder in `themes/<theme-name>/`

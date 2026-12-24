@@ -19,7 +19,7 @@ export RUBY_CONFIGURE_OPTS="--with-libyaml-dir=/opt/homebrew/opt/libyaml"
 
 # PATH, highest priority first. Relative entries (./bin, node_modules/.bin)
 # are kept LAST so a repo's bin/ can't shadow real commands.
-PATH="/opt/homebrew/bin:/opt/homebrew/sbin"
+PATH="$HOME/.cargo/bin:/opt/homebrew/bin:/opt/homebrew/sbin"
 PATH="$PATH:/opt/homebrew/opt/openssl@3/bin"
 PATH="$PATH:$HOME/.rbenv/bin:$HOME/.local/bin"
 PATH="$PATH:$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin"

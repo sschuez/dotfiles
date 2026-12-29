@@ -230,8 +230,10 @@ syntax, the same file Claude Code uses), defaulting to `.env`,
 `config/master.key` and `config/credentials/*.key`.
 
 **Removal** runs `docker compose down` for that project (with volumes and
-images), drops host Postgres databases named `<project>_*`, stops servers still
+images), drops host Postgres databases named `<project>_*` (never those of another
+worktree, such as `minor-fixes-ii` beside `minor-fixes`), stops servers still
 running from the worktree, removes it, and deletes the branch only if merged.
+`scripts/wt.test.sh` checks which databases go, against a fake `psql`.
 
 **Making a repo worktree-ready** only needs parameterized compose ports:
 
